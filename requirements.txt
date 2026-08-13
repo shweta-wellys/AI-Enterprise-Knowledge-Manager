@@ -1,0 +1,6 @@
+google-genai
+PyMuPDF
+chromadb
+sentence-transformers
+numpy
+torch
